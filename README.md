@@ -1,3 +1,13 @@
+<h1 align="center">
+  Hi 👋, I'm Yash Pakhale
+</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Open+Source+Contributor;Machine+Learning+Enthusiast;Aspiring+Researcher;Always+Learning+Something+New" />
+</p>
+
+
+
 # 💫 About Me:
 I am a second-year Computer Science and Data Science student passionate about problem-solving, technology, open source, and student-driven innovation. I enjoy building impactful projects, participating in hackathons, and continuously exploring new technologies to solve real-world problems.<br><br>🔭 I'm currently working on AI-powered solutions, and full-stack development projects.<br><br>👯 I'm looking to collaborate on **Open Source, AI/ML, Developer Tools, and innovative hackathon projects**.<br><br>🤝 I'm looking for help with **system design, backend engineering, and building scalable applications**.<br><br>🌱 I'm currently learning **Data Structures & Algorithms, Go, AI/ML, and Software Engineering**.<br><br>💬 Ask me about **C, C++, Python, Full-Stack Development, GitHub, Open Source, and Hackathons**.<br><br>⚡ Fun fact: I believe **Network = Net Worth** — I love building things, participating in hackathons, and learning by collaborating with developers.
 
